@@ -11,8 +11,8 @@ To write a Python program that defines a function which accepts two values and r
 5. Call the `result` function with the user-provided values.
 
 ## 🧾 Program
-Name: Dineesh A  
-Reg no: 26015651
+Name: Humaira A  
+Reg no: 212226040190
 
 ```python
 def result(a, b):
